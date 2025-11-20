@@ -1,0 +1,14 @@
+pandas
+scikit-learn
+joblib
+numpy
+psutil
+streamlit
+matplotlib
+
+# Platform-specific window tracking
+# For Linux (X11):
+python-xlib; sys_platform == 'linux'
+ewmh; sys_platform == 'linux'
+
+# For Windows:

@@ -1,0 +1,30 @@
+activities,productivity_time,learning_time,entertainment_time,communication_time,health_time,other_time,recommendation
+vscode - project.py (120m); chrome - docs (60m),7200,3600,0,600,0,0,continue coding
+chrome - youtube (90m); vscode - code (30m),1800,0,5400,0,0,0,take a break
+pdf - tutorial (60m); vscode - practice (60m),3600,3600,0,0,0,0,practice what you learned
+gmail - emails (30m); whatsapp - chat (30m),0,0,0,1800,0,0,focus on tasks
+vscode - debugging (100m); stackoverflow - research (20m),6000,1200,0,0,0,0,debug code
+youtube - music (50m); netflix - show (70m),0,0,4200,0,0,0,switch to productive task
+vscode - new feature (80m); github - commit (40m),4800,2400,0,0,0,0,continue coding
+slack - team chat (60m); email - reply (30m),0,0,0,1800,0,0,focus on tasks
+coursera - course (90m); notes - review (30m),0,5400,0,0,0,0,practice what you learned
+pdf - reading (118m); vscode - practice (45m),9780,9780,0,0,0,0,continue coding
+gmail - emails (66m); slack - chat (57m),0,0,0,7380,0,0,switch to productive task
+pdf - reading (120m); vscode - practice (101m),13260,13260,0,0,0,0,debug code
+netflix - show (52m); break - rest (87m),0,0,8340,0,8340,0,learn something new
+vscode - coding (102m); chrome - research (118m),13200,0,0,0,0,0,take a break
+stackoverflow - question (77m); vscode - implement (61m),8280,8280,0,0,0,0,focus on tasks
+github - pull request (105m); vscode - debug (111m),12960,0,0,0,0,0,switch to productive task
+netflix - show (90m); break - rest (60m),0,0,9000,0,9000,0,debug code
+pdf - reading (41m); vscode - practice (55m),5760,5760,0,0,0,0,debug code
+stackoverflow - question (111m); vscode - implement (115m),13560,13560,0,0,0,0,debug code
+whatsapp - messages (114m); email - send (59m),0,0,0,10380,0,0,take a break
+whatsapp - messages (36m); email - send (92m),0,0,0,7680,0,0,debug code
+github - pull request (82m); vscode - debug (72m),9240,0,0,0,0,0,review progress
+stackoverflow - question (110m); vscode - implement (84m),11640,11640,0,0,0,0,focus on tasks
+youtube - videos (40m); spotify - music (46m),0,0,5160,0,0,0,switch to productive task
+netflix - show (37m); break - rest (85m),0,0,7320,0,7320,0,continue coding
+whatsapp - messages (116m); email - send (50m),0,0,0,9960,0,0,switch to productive task
+vscode - coding (60m); chrome - research (41m),6060,0,0,0,0,0,learn something new
+netflix - show (87m); break - rest (105m),0,0,11520,0,11520,0,debug code
+vscode - coding (53m); chrome - research (120m),10380,0,0,0,0,0,take a break
